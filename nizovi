@@ -1,0 +1,846 @@
+1. Učitati niz i ispisati ga
+C++
+
+// Postavka: Učitati niz od n elemenata i ispisati ga
+for (int i = 0; i < n; i++) {
+    cin >> niz[i];
+}
+for (int i = 0; i < n; i++) {
+    cout << niz[i] << " ";
+}
+
+2. Izračunati sumu elemenata
+C++
+
+// Postavka: Izračunati sumu svih elemenata u nizu
+int suma = 0;
+for (int i = 0; i < n; i++) {
+    suma += niz[i];
+}
+
+3. Izračunati prosjek
+C++
+
+// Postavka: Izračunati aritmetičku sredinu (prosjek) elemenata niza
+int suma = 0;
+for (int i = 0; i < n; i++) {
+    suma += niz[i];
+}
+double prosjek = (double)suma / n;
+
+4. Pronaći najveći element
+C++
+
+// Postavka: Pronaći vrijednost najvećeg elementa u nizu
+int max = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) {
+        max = niz[i];
+    }
+}
+
+5. Pronaći najmanji element
+C++
+
+// Postavka: Pronaći vrijednost najmanjeg elementa u nizu
+int min = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] < min) {
+        min = niz[i];
+    }
+}
+
+6. Izbrojati parne brojeve
+C++
+
+// Postavka: Izbrojati koliko ima parnih brojeva u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 == 0) {
+        brojac++;
+    }
+}
+
+7. Izbrojati neparne brojeve
+C++
+
+// Postavka: Izbrojati koliko ima neparnih brojeva u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 != 0) {
+        brojac++;
+    }
+}
+
+8. Izbrojati brojeve veće od X
+C++
+
+// Postavka: Izbrojati koliko elemenata niza je strogo veće od unesenog broja X
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] > X) {
+        brojac++;
+    }
+}
+
+9. Izbrojati brojeve manje od X
+C++
+
+// Postavka: Izbrojati koliko elemenata niza je strogo manje od unesenog broja X
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] < X) {
+        brojac++;
+    }
+}
+
+10. Naći indeks najvećeg elementa
+C++
+
+// Postavka: Pronaći poziciju (indeks) najvećeg elementa u nizu
+int indeksMax = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] > niz[indeksMax]) {
+        indeksMax = i;
+    }
+}
+
+11. Naći indeks najmanjeg elementa
+C++
+
+// Postavka: Pronaći poziciju (indeks) najmanjeg elementa u nizu
+int indeksMin = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] < niz[indeksMin]) {
+        indeksMin = i;
+    }
+}
+
+12. Zamijeniti sve negativne sa 0
+C++
+
+// Postavka: Modifikovati niz tako da se svaki negativan broj zamijeni nulom
+for (int i = 0; i < n; i++) {
+    if (niz[i] < 0) {
+        niz[i] = 0;
+    }
+}
+
+13. Pomnožiti sve elemente sa 2
+C++
+
+// Postavka: Pomnožiti svaki element niza sa 2
+for (int i = 0; i < n; i++) {
+    niz[i] *= 2;
+}
+
+14. Naći proizvod svih elemenata
+C++
+
+// Postavka: Izračunati proizvod svih elemenata u nizu
+long long proizvod = 1;
+for (int i = 0; i < n; i++) {
+    proizvod *= niz[i];
+}
+
+15. Prebrojati nule u nizu
+C++
+
+// Postavka: Izbrojati koliko se puta broj 0 pojavljuje u nizu
+int brojacNula = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == 0) {
+        brojacNula++;
+    }
+}
+
+16. Provjeriti da li postoji broj X
+C++
+
+// Postavka: Provjeriti da li se broj X nalazi u nizu (ispisati poruku)
+bool postoji = false;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        postoji = true;
+        break;
+    }
+}
+if (postoji) cout << "Broj X postoji u nizu.";
+else cout << "Broj X ne postoji u nizu.";
+
+17. Ispisati elemente veće od prosjeka
+C++
+
+// Postavka: Prvo naći prosjek, a zatim ispisati sve elemente koji su veći od njega
+int suma = 0;
+for (int i = 0; i < n; i++) suma += niz[i];
+double prosjek = (double)suma / n;
+
+for (int i = 0; i < n; i++) {
+    if (niz[i] > prosjek) {
+        cout << niz[i] << " ";
+    }
+}
+
+18. Sabrati samo parne brojeve
+C++
+
+// Postavka: Izračunati sumu samo onih elemenata koji su parni
+int sumaParnih = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 == 0) {
+        sumaParnih += niz[i];
+    }
+}
+
+19. Sabrati samo neparne brojeve
+C++
+
+// Postavka: Izračunati sumu samo onih elemenata koji su neparni
+int sumaNeparnih = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 != 0) {
+        sumaNeparnih += niz[i];
+    }
+}
+
+20. Naći razliku max i min
+C++
+
+// Postavka: Izračunati razliku između najvećeg i najmanjeg elementa niza
+int max = niz[0], min = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) max = niz[i];
+    if (niz[i] < min) min = niz[i];
+}
+int razlika = max - min;
+
+🟡 21–40 (LOGIKA + USLOVI)
+21. Koliko elemenata je veće od prvog
+C++
+
+// Postavka: Izbrojati elemente koji imaju veću vrijednost od prvog elementa (niz[0])
+int brojac = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] > niz[0]) {
+        brojac++;
+    }
+}
+
+22. Koliko elemenata je manje od zadnjeg
+C++
+
+// Postavka: Izbrojati elemente koji imaju manju vrijednost od zadnjeg elementa (niz[n-1])
+int brojac = 0;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] < niz[n - 1]) {
+        brojac++;
+    }
+}
+
+23. Ispisati elemente između A i B
+C++
+
+// Postavka: Ispisati sve elemente čija je vrijednost u intervalu [A, B]
+for (int i = 0; i < n; i++) {
+    if (niz[i] >= A && niz[i] <= B) {
+        cout << niz[i] << " ";
+    }
+}
+
+24. Naći drugi najveći element
+C++
+
+// Postavka: Pronaći drugi po veličini element u nizu
+int max = niz[0];
+int drugiMax = -2147483648; // Najmanji mogući int (INT_MIN)
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) {
+        drugiMax = max;
+        max = niz[i];
+    } else if (niz[i] > drugiMax && niz[i] != max) {
+        drugiMax = niz[i];
+    }
+}
+
+25. Naći drugi najmanji element
+C++
+
+// Postavka: Pronaći drugi najmanji element u nizu
+int min = niz[0];
+int drugiMin = 2147483647; // Najveći mogući int (INT_MAX)
+for (int i = 1; i < n; i++) {
+    if (niz[i] < min) {
+        drugiMin = min;
+        min = niz[i];
+    } else if (niz[i] < drugiMin && niz[i] != min) {
+        drugiMin = niz[i];
+    }
+}
+
+26. Provjeriti da li je niz rastući
+C++
+
+// Postavka: Provjeriti da li je svaki sljedeći element veći ili jednak prethodnom
+bool rastuci = true;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] > niz[i + 1]) {
+        rastuci = false;
+        break;
+    }
+}
+
+27. Provjeriti da li je niz opadajući
+C++
+
+// Postavka: Provjeriti da li je svaki sljedeći element manji ili jednak prethodnom
+bool opadajuci = true;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] < niz[i + 1]) {
+        opadajuci = false;
+        break;
+    }
+}
+
+28. Provjeriti da li su svi elementi jednaki
+C++
+
+// Postavka: Provjeriti da li su svi elementi u nizu identični prvom elementu
+bool sviJednaki = true;
+for (int i = 1; i < n; i++) {
+    if (niz[i] != niz[0]) {
+        sviJednaki = false;
+        break;
+    }
+}
+
+29. Naći koliko puta se pojavljuje X
+C++
+
+// Postavka: Prebrojati frekvenciju (pojavljivanje) elementa X u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        brojac++;
+    }
+}
+
+30. Zamijeniti sve X sa Y
+C++
+
+// Postavka: Svaki element koji ima vrijednost X zamijeniti vrijednošću Y
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        niz[i] = Y;
+    }
+}
+
+31. Obrnuti niz (reverse)
+C++
+
+// Postavka: Obrnuti redoslijed elemenata u nizu (zamjena sa početka i kraja prema sredini)
+for (int i = 0; i < n / 2; i++) {
+    int temp = niz[i];
+    niz[i] = niz[n - 1 - i];
+    niz[n - 1 - i] = temp;
+}
+
+32. Pomjeriti elemente ulijevo
+C++
+
+// Postavka: Ciklično pomjeriti sve elemente za jedno mjesto ulijevo (prvi ide na kraj)
+int temp = niz[0];
+for (int i = 0; i < n - 1; i++) {
+    niz[i] = niz[i + 1];
+}
+niz[n - 1] = temp;
+
+33. Pomjeriti elemente udesno
+C++
+
+// Postavka: Ciklično pomjeriti sve elemente za jedno mjesto udesno (zadnji ide na početak)
+int temp = niz[n - 1];
+for (int i = n - 1; i > 0; i--) {
+    niz[i] = niz[i - 1];
+}
+niz[0] = temp;
+
+34. Ukloniti negativne (logički)
+C++
+
+// Postavka: "Ukloniti" negativne brojeve tako što pozitivne pomjerimo naprijed i smanjimo brojač elemenata `n`
+int novaDuzina = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] >= 0) {
+        niz[novaDuzina] = niz[i];
+        novaDuzina++;
+    }
+}
+n = novaDuzina; // n sada predstavlja novu dužinu niza
+
+35. Ispisati samo pozitivne
+C++
+
+// Postavka: Proći kroz niz i ispisati samo elemente koji su veći od 0
+for (int i = 0; i < n; i++) {
+    if (niz[i] > 0) {
+        cout << niz[i] << " ";
+    }
+}
+
+36. Ispisati samo neparne na parnim indeksima
+C++
+
+// Postavka: Ispisati element ako je indeks i paran (0, 2, 4...), a sama vrijednost niz[i] neparna
+for (int i = 0; i < n; i += 2) { 
+    if (niz[i] % 2 != 0) {
+        cout << niz[i] << " ";
+    }
+}
+
+37. Naći sumu elemenata na parnim indeksima
+C++
+
+// Postavka: Sabrati elemente koji se nalaze na pozicijama 0, 2, 4, 6...
+int sumaParnihIndeksa = 0;
+for (int i = 0; i < n; i += 2) {
+    sumaParnihIndeksa += niz[i];
+}
+
+38. Naći sumu elemenata na neparnim indeksima
+C++
+
+// Postavka: Sabrati elemente koji se nalaze na pozicijama 1, 3, 5, 7...
+int sumaNeparnihIndeksa = 0;
+for (int i = 1; i < n; i += 2) {
+    sumaNeparnihIndeksa += niz[i];
+}
+
+39. Provjeriti da li niz sadrži duplikate
+C++
+
+// Postavka: Provjeriti da li se bilo koji broj pojavljuje više od jednog puta u nizu
+bool imaDuplikate = false;
+for (int i = 0; i < n - 1; i++) {
+    for (int j = i + 1; j < n; j++) {
+        if (niz[i] == niz[j]) {
+            imaDuplikate = true;
+            break;
+        }
+    }
+    if (imaDuplikate) break;
+}
+
+40. Ispisati duplikate
+C++
+
+// Postavka: Ispisati elemente koji se ponavljaju (pazeći da isti duplikat ne ispišemo više puta)
+for (int i = 0; i < n; i++) {
+    bool vecIspisan = false;
+    for (int k = 0; k < i; k++) {
+        if (niz[i] == niz[k]) {
+            vecIspisan = true;
+            break;
+        }
+    }
+    if (vecIspisan) continue;
+
+    for (int j = i + 1; j < n; j++) {
+        if (niz[i] == niz[j]) {
+            cout << niz[i] << " ";
+            break; 
+        }
+    }
+}
+
+prebaci mi to u txt fajl
+
+Tvoj TXT fajl sa svim zadacima je spreman.
+TXT icon
+zadaci_nizovi
+ TXT 
+
+Fajl sadrži sve postavke, rješenja i čitko je struktuiran tako da ga odmah možeš podići na svoj GitHub repozitorij.
+
+
+Gemini is AI and can make mistakes.
+
+1. Učitati niz i ispisati ga
+// Postavka: Učitati niz od n elemenata i ispisati ga
+for (int i = 0; i < n; i++) {
+    cin >> niz[i];
+}
+for (int i = 0; i < n; i++) {
+    cout << niz[i] << " ";
+}
+
+2. Izračunati sumu elemenata
+// Postavka: Izračunati sumu svih elemenata u nizu
+int suma = 0;
+for (int i = 0; i < n; i++) {
+    suma += niz[i];
+}
+
+3. Izračunati prosjek
+// Postavka: Izračunati aritmetičku sredinu (prosjek) elemenata niza
+int suma = 0;
+for (int i = 0; i < n; i++) {
+    suma += niz[i];
+}
+double prosjek = (double)suma / n;
+
+4. Pronaći najveći element
+// Postavka: Pronaći vrijednost najvećeg elementa u nizu
+int max = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) {
+        max = niz[i];
+    }
+}
+
+5. Pronaći najmanji element
+// Postavka: Pronaći vrijednost najmanjeg elementa u nizu
+int min = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] < min) {
+        min = niz[i];
+    }
+}
+
+6. Izbrojati parne brojeve
+// Postavka: Izbrojati koliko ima parnih brojeva u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 == 0) {
+        brojac++;
+    }
+}
+
+7. Izbrojati neparne brojeve
+// Postavka: Izbrojati koliko ima neparnih brojeva u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 != 0) {
+        brojac++;
+    }
+}
+
+8. Izbrojati brojeve veće od X
+// Postavka: Izbrojati koliko elemenata niza je strogo veće od unesenog broja X
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] > X) {
+        brojac++;
+    }
+}
+
+9. Izbrojati brojeve manje od X
+// Postavka: Izbrojati koliko elemenata niza je strogo manje od unesenog broja X
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] < X) {
+        brojac++;
+    }
+}
+
+10. Naći indeks najvećeg elementa
+// Postavka: Pronaći poziciju (indeks) najvećeg elementa u nizu
+int indeksMax = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] > niz[indeksMax]) {
+        indeksMax = i;
+    }
+}
+
+11. Naći indeks najmanjeg elementa
+// Postavka: Pronaći poziciju (indeks) najmanjeg elementa u nizu
+int indeksMin = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] < niz[indeksMin]) {
+        indeksMin = i;
+    }
+}
+
+12. Zamijeniti sve negativne sa 0
+// Postavka: Modifikovati niz tako da se svaki negativan broj zamijeni nulom
+for (int i = 0; i < n; i++) {
+    if (niz[i] < 0) {
+        niz[i] = 0;
+    }
+}
+
+13. Pomnožiti sve elemente sa 2
+// Postavka: Pomnožiti svaki element niza sa 2
+for (int i = 0; i < n; i++) {
+    niz[i] *= 2;
+}
+
+14. Naći proizvod svih elemenata
+// Postavka: Izračunati proizvod svih elemenata u nizu
+long long proizvod = 1;
+for (int i = 0; i < n; i++) {
+    proizvod *= niz[i];
+}
+
+15. Prebrojati nule u nizu
+// Postavka: Izbrojati koliko se puta broj 0 pojavljuje u nizu
+int brojacNula = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == 0) {
+        brojacNula++;
+    }
+}
+
+16. Provjeriti da li postoji broj X
+// Postavka: Provjeriti da li se broj X nalazi u nizu (ispisati poruku)
+bool postoji = false;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        postoji = true;
+        break;
+    }
+}
+if (postoji) cout << "Broj X postoji u nizu.";
+else cout << "Broj X ne postoji u nizu.";
+
+17. Ispisati elemente veće od prosjeka
+// Postavka: Prvo naći prosjek, a zatim ispisati sve elemente koji su veći od njega
+int suma = 0;
+for (int i = 0; i < n; i++) suma += niz[i];
+double prosjek = (double)suma / n;
+
+for (int i = 0; i < n; i++) {
+    if (niz[i] > prosjek) {
+        cout << niz[i] << " ";
+    }
+}
+
+18. Sabrati samo parne brojeve
+// Postavka: Izračunati sumu samo onih elemenata koji su parni
+int sumaParnih = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 == 0) {
+        sumaParnih += niz[i];
+    }
+}
+
+19. Sabrati samo neparne brojeve
+// Postavka: Izračunati sumu samo onih elemenata koji su neparni
+int sumaNeparnih = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] % 2 != 0) {
+        sumaNeparnih += niz[i];
+    }
+}
+
+20. Naći razliku max i min
+// Postavka: Izračunati razliku između najvećeg i najmanjeg elementa niza
+int max = niz[0], min = niz[0];
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) max = niz[i];
+    if (niz[i] < min) min = niz[i];
+}
+int razlika = max - min;
+
+
+🟡 21–40 (LOGIKA + USLOVI)
+
+21. Koliko elemenata je veće od prvog
+// Postavka: Izbrojati elemente koji imaju veću vrijednost od prvog elementa (niz[0])
+int brojac = 0;
+for (int i = 1; i < n; i++) {
+    if (niz[i] > niz[0]) {
+        brojac++;
+    }
+}
+
+22. Koliko elemenata je manje od zadnjeg
+// Postavka: Izbrojati elemente koji imaju manju vrijednost od zadnjeg elementa (niz[n-1])
+int brojac = 0;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] < niz[n - 1]) {
+        brojac++;
+    }
+}
+
+23. Ispisati elemente između A i B
+// Postavka: Ispisati sve elemente čija je vrijednost u intervalu [A, B]
+for (int i = 0; i < n; i++) {
+    if (niz[i] >= A && niz[i] <= B) {
+        cout << niz[i] << " ";
+    }
+}
+
+24. Naći drugi najveći element
+// Postavka: Pronaći drugi po veličini element u nizu
+int max = niz[0];
+int drugiMax = -2147483648; // Najmanji mogući int (INT_MIN)
+for (int i = 1; i < n; i++) {
+    if (niz[i] > max) {
+        drugiMax = max;
+        max = niz[i];
+    } else if (niz[i] > drugiMax && niz[i] != max) {
+        drugiMax = niz[i];
+    }
+}
+
+25. Naći drugi najmanji element
+// Postavka: Pronaći drugi najmanji element u nizu
+int min = niz[0];
+int drugiMin = 2147483647; // Najveći mogući int (INT_MAX)
+for (int i = 1; i < n; i++) {
+    if (niz[i] < min) {
+        drugiMin = min;
+        min = niz[i];
+    } else if (niz[i] < drugiMin && niz[i] != min) {
+        drugiMin = niz[i];
+    }
+}
+
+26. Provjeriti da li je niz rastući
+// Postavka: Provjeriti da li je svaki sljedeći element veći ili jednak prethodnom
+bool rastuci = true;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] > niz[i + 1]) {
+        rastuci = false;
+        break;
+    }
+}
+
+27. Provjeriti da li je niz opadajući
+// Postavka: Provjeriti da li je svaki sljedeći element manji ili jednak prethodnom
+bool opadajuci = true;
+for (int i = 0; i < n - 1; i++) {
+    if (niz[i] < niz[i + 1]) {
+        opadajuci = false;
+        break;
+    }
+}
+
+28. Provjeriti da li su svi elementi jednaki
+// Postavka: Provjeriti da li su svi elementi u nizu identični prvom elementu
+bool sviJednaki = true;
+for (int i = 1; i < n; i++) {
+    if (niz[i] != niz[0]) {
+        sviJednaki = false;
+        break;
+    }
+}
+
+29. Naći koliko puta se pojavljuje X
+// Postavka: Prebrojati frekvenciju (pojavljivanje) elementa X u nizu
+int brojac = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        brojac++;
+    }
+}
+
+30. Zamijeniti sve X sa Y
+// Postavka: Svaki element koji ima vrijednost X zamijeniti vrijednošću Y
+for (int i = 0; i < n; i++) {
+    if (niz[i] == X) {
+        niz[i] = Y;
+    }
+}
+
+31. Obrnuti niz (reverse)
+// Postavka: Obrnuti redoslijed elemenata u nizu (zamjena sa početka i kraja prema sredini)
+for (int i = 0; i < n / 2; i++) {
+    int temp = niz[i];
+    niz[i] = niz[n - 1 - i];
+    niz[n - 1 - i] = temp;
+}
+
+32. Pomjeriti elemente ulijevo
+// Postavka: Ciklično pomjeriti sve elemente za jedno mjesto ulijevo (prvi ide na kraj)
+int temp = niz[0];
+for (int i = 0; i < n - 1; i++) {
+    niz[i] = niz[i + 1];
+}
+niz[n - 1] = temp;
+
+33. Pomjeriti elemente udesno
+// Postavka: Ciklično pomjeriti sve elemente za jedno mjesto udesno (zadnji ide na početak)
+int temp = niz[n - 1];
+for (int i = n - 1; i > 0; i--) {
+    niz[i] = niz[i - 1];
+}
+niz[0] = temp;
+
+34. Ukloniti negativne (logički)
+// Postavka: "Ukloniti" negativne brojeve tako što pozitivne pomjerimo naprijed i smanjimo brojač elemenata `n`
+int novaDuzina = 0;
+for (int i = 0; i < n; i++) {
+    if (niz[i] >= 0) {
+        niz[novaDuzina] = niz[i];
+        novaDuzina++;
+    }
+}
+n = novaDuzina; // n sada predstavlja novu dužinu niza
+
+35. Ispisati samo pozitivne
+// Postavka: Proći kroz niz i ispisati samo elemente koji su veći od 0
+for (int i = 0; i < n; i++) {
+    if (niz[i] > 0) {
+        cout << niz[i] << " ";
+    }
+}
+
+36. Ispisati samo neparne na parnim indeksima
+// Postavka: Ispisati element ako je indeks i paran (0, 2, 4...), a sama vrijednost niz[i] neparna
+for (int i = 0; i < n; i += 2) { 
+    if (niz[i] % 2 != 0) {
+        cout << niz[i] << " ";
+    }
+}
+
+37. Naći sumu elemenata na parnim indeksima
+// Postavka: Sabrati elemente koji se nalaze na pozicijama 0, 2, 4, 6...
+int sumaParnihIndeksa = 0;
+for (int i = 0; i < n; i += 2) {
+    sumaParnihIndeksa += niz[i];
+}
+
+38. Naći sumu elemenata na neparnim indeksima
+// Postavka: Sabrati elemente koji se nalaze na pozicijama 1, 3, 5, 7...
+int sumaNeparnihIndeksa = 0;
+for (int i = 1; i < n; i += 2) {
+    sumaNeparnihIndeksa += niz[i];
+}
+
+39. Provjeriti da li niz sadrži duplikate
+// Postavka: Provjeriti da li se bilo koji broj pojavljuje više od jednog puta u nizu
+bool imaDuplikate = false;
+for (int i = 0; i < n - 1; i++) {
+    for (int j = i + 1; j < n; j++) {
+        if (niz[i] == niz[j]) {
+            imaDuplikate = true;
+            break;
+        }
+    }
+    if (imaDuplikate) break;
+}
+
+40. Ispisati duplikate
+// Postavka: Ispisati elemente koji se ponavljaju (pazeći da isti duplikat ne ispišemo više puta)
+for (int i = 0; i < n; i++) {
+    bool vecIspisan = false;
+    for (int k = 0; k < i; k++) {
+        if (niz[i] == niz[k]) {
+            vecIspisan = true;
+            break;
+        }
+    }
+    if (vecIspisan) continue;
+
+    for (int j = i + 1; j < n; j++) {
+        if (niz[i] == niz[j]) {
+            cout << niz[i] << " ";
+            break; 
+        }
+    }
+}
+
+zadaci_nizovi.txt
+Displaying zadaci_nizovi.txt.
